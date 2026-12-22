@@ -62,3 +62,4 @@ Set the gate threshold low on day one and leave it there. New users slam the gat
 Waves and Renaissance Vox are trademarks of Waves Audio Ltd. This page is an independent write up and is not affiliated with or endorsed by Waves.
 
 <!-- m:5e634c31dc -->
+
